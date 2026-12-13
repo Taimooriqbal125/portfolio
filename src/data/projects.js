@@ -1,5 +1,38 @@
 export const projects = [
   {
+    id: 6,
+    title: "RnR Chauffeurs Driver App",
+    description:
+      "Manage ride assignments, update trip progress, share live location during rides, and receive booking alerts.",
+    image: "/images/RNR Chauffeurs.png",
+    tags: ["Ride Assignments", "Trip Status", "Live Location Sharing", "Push Notifications"],
+    github: "https://github.com/Qamarz74/rnr-driver-app",
+    live: "https://apps.apple.com/us/app/rnr-chauffers/id6797805701",
+    featured: true,
+  },
+  {
+    id: 5,
+    title: "RnRLS Passenger App",
+    description:
+      "Book chauffeur rides, track your driver live, follow trip updates, and receive push notifications.",
+    image: "/images/RNRLS.png",
+    tags: ["Ride Booking", "Live Driver Tracking", "Trip Status", "Push Notifications"],
+    github: "https://github.com/Qamarz74/rnr-pessenger-app",
+    live: "https://apps.apple.com/us/app/rnrls/id6748699992",
+    featured: true,
+  },
+  {
+    id: 7,
+    title: "Society Management System",
+    description:
+      "A full-stack platform for managing housing society plots, bookings, customers, agents, and finances.",
+    image: "/images/Al-Rehmat.png",
+    tags: ["Next.js", "Express REST API", "Plot & Booking Management", "Payments & Installments", "Role-Based Access"],
+    github: "https://github.com/Taimooriqbal125/society_frontend",
+    live: null,
+    featured: true,
+  },
+  {
     id: 1,
     title: "Skin Firts",
     description: "Expert care for healthy glowing skin",
